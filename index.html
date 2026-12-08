@@ -95,7 +95,7 @@ window.goPage=p=>{document.querySelectorAll('.page').forEach(x=>x.classList.togg
 function scheduleAutosave(){
 clearTimeout(autosaveTimer);
 const status=document.getElementById('saveStatus');
-if(status)status.textContent='Guardando…';
+if(status)status.textContent='Guardando…...';
 autosaveTimer=setTimeout(()=>{
 const id=document.getElementById('id').value;
 const title=document.getElementById('title').value.trim();
