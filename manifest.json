@@ -1,0 +1,14 @@
+{
+  "name": "Mi Cuaderno Digital",
+  "short_name": "Mi Cuaderno",
+  "description": "Tu espacio personal para guardar y volver a encontrar todo lo que aprendes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#112c44",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "./icon.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}
